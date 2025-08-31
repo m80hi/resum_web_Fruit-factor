@@ -1,0 +1,84 @@
+
+
+body{
+    background-color: #fff;
+    direction: rtl;
+    background: none;
+}
+
+
+
+#element{
+    width: 100%;
+    background-color: #fff;
+    margin: 10px auto;
+
+    padding: 30px;
+    
+}
+
+table{
+    width: 100%;
+}
+
+.title{
+    width: 20%;
+    
+}
+
+.content{
+    width: 100%;
+   
+}
+
+table input[type='text'],
+input[type='number']{
+    display: non;
+}
+
+
+input[type='text'],
+input[type='number']{
+ display: none;
+}
+
+.btn:hover{
+display: none;
+}
+
+.btn{
+display: none;
+}
+
+tbody tr td,
+thead tr,td {
+    text-align: center;
+    padding: 5px;
+}
+
+/* #resultTable tr :nth-child(2n){
+    background-color: #d50e0e;
+} */
+
+#resultTable tbody tr:nth-child(2n){
+     background-color: #eee;
+}
+
+thead{
+    background-color: #3676df;
+    color: #fff;
+    
+}
+
+#sum{
+    width: 100%;
+    text-align: center;
+    background-color: #3676df;
+    color: #fff;
+}
+
+#printDisble{
+    display: none;
+    
+}
+

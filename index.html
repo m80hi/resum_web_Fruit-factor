@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>salam man barghashtam</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" media="print" href="print.css">
+  <link rel="stylesheet" href="fontawesome-free-5.15.4-web/css/all.css">
+
+</head>
+
+<body id="my-body">
+
+  <div id="holder">
+    <div id="element">
+
+      <form>
+
+        <table>
+
+          <tr>
+            <td class="title">نام مشتری :</td>
+            <td class="content">
+              <input id="customer" type="text" name="customer">
+            </td>
+          </tr>
+
+          <tr>
+            <td colspan="2">
+              <br>
+              <hr><br>
+            </td>
+          </tr>
+          </table>
+
+          <table id="printDisble">
+ 
+
+          <tr>
+            <td class="title">نام محصول </td>
+            <td class="content">
+              <input id="productName" type="text" name="productName">
+            </td>
+          </tr>
+
+
+          <tr>
+            <td class="title">فی محصول </td>
+            <td class="content">
+              <input id="productPrice" type="text" name="productPrice">
+            </td>
+          </tr>
+
+
+          <tr>
+            <td class="title">تعداد</td>
+            <td class="content">
+              <input id="productQTY" type="number" name="productQTY">
+            </td>
+          </tr>
+
+
+     
+          <tr>
+            <td colspan="2">
+        <input class="btn" id="btn" type="button" value="ثبت">
+              
+            </td>
+          </tr>
+
+
+          <tr>
+            <td colspan="2">
+              <br>
+              <hr><br>
+            </td>
+          </tr>
+
+        </table>
+
+        <table id="resultTable">
+
+          <thead>
+            <tr>
+              <td>محصول</td>
+              <td>قیمت</td>
+              <td>تعداد</td>
+              <td>مجموع</td>
+            </tr>
+          </thead>
+
+          <tbody id="t-body">
+
+        
+
+          </tbody>
+
+          
+        </table>
+
+        <div id="sum"> </div><br><br>
+
+        <input class="btn" id="printBtn" type="button" value="چاپ فاکتور">
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
